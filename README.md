@@ -31,7 +31,7 @@ Sou entusiasta de tecnologia, apaixonado por programação, games e tudo relacio
 ## Minhas Conquistas 🎮
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=seunome&show_icons=true&theme=dark" alt="Estatísticas GitHub"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=0qmt&show_icons=true&theme=dark" alt="Estatísticas GitHub"/>
 </p>
 
 ---
